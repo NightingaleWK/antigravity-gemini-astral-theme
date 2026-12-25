@@ -82,7 +82,7 @@ agy plugin install https://github.com/NightingaleWK/antigravity-gemini-astral-th
 antigravity-gemini-astral-theme/
 ├── plugin.json                         # 插件清单
 ├── README.md                           # 使用说明与预览
-├── LICENSE                             # MITNC-1.0（MIT + NO CLAUDE）代码协议 + 非商用二创说明
+├── LICENSE                             # MITNC-1.1（MIT + No Capture）代码协议 + 非商用二创说明
 ├── themes/
 │   ├── gemini-astral-dark.json         # Gemini 星辉（暗夜）
 │   ├── gemini-astral-light.json        # Gemini 星辉（明亮）
@@ -113,7 +113,7 @@ agy plugin install .
 
 ## 致谢与免责声明
 
-- 本项目配置、文档及 SVG 布局包装代码采用 **`MITNC-1.0`**（MIT + NO CLAUDE，`LicenseRef-MITNC-1.0`，详见 [LICENSE](./LICENSE)）；请注意 `MITNC-1.0` 属于 Source-Available 协议，且 `assets/` 下的角色二创美术素材仍严格仅限非商业免费交流使用。
+- 本项目配置、文档及 SVG 布局包装代码采用 **`MITNC-1.1`**（MIT + No Capture，`LicenseRef-MITNC-1.1`，详见 [LICENSE](./LICENSE)）；请注意 `MITNC-1.1` 属于 Source-Available 协议，且 `assets/` 下的角色二创美术素材仍严格仅限非商业免费交流使用。
 - 本项目为**非官方粉丝开源主题（Unofficial Fan Theme）**，与 Google LLC 无任何隶属、赞助或背书关系；“Gemini” 及 “Antigravity” 均为 Google LLC 的相关商标。
 - 角色视觉设定致敬 **ZipZipPipe** 创作的 Gemini 娘拟人形象（参考页面：[genderswapai.com/zh-CN/ai-gijinka/gemini](https://genderswapai.com/zh-CN/ai-gijinka/gemini)）。
 - 仓库 `assets/` 中的壁纸与 Q 版插画为基于上述公开角色设定的 AI 辅助二创衍生作品，**仅限免费、非商业的个人学习与社区交流使用**；请勿用于任何商业用途。如原作者或权利方希望调整或移除相关素材，欢迎随时提交 Issue 联系处理。
