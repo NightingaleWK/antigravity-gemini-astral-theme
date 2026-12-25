@@ -1,0 +1,13 @@
+{
+  "name": "gemini-astral-theme",
+  "displayName": "Gemini 星辉主题",
+  "description": "以 ZipZipPipe 版 Gemini 娘为灵感的 Antigravity 暗夜/晨雾昼夜双模式办公主题合集，内置「Gemini 星辉」与「Gemini 星海专注」两套预设，均配对话页右下角昼夜 Q 版哈吉咪。",
+  "version": "1.5.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "NightingaleWK",
+    "url": "https://github.com/NightingaleWK"
+  },
+  "homepage": "https://github.com/NightingaleWK/antigravity-gemini-astral-theme",
+  "repository": "https://github.com/NightingaleWK/antigravity-gemini-astral-theme"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "gemini-cosmic-focus-dark",
+  "label": "Gemini 星海专注",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0E1119",
+    "foreground": "#DFE4F2",
+    "primary": "#859CF8",
+    "primaryForeground": "#0B0E1A",
+    "codeForeground": "#C3A6FA",
+    "sidebar": "#0A0D14",
+    "card": "#151926",
+    "homeGlow": "#7B8EF51A",
+    "border": "#8FA2D420",
+    "cardBorder": "#A1AEE02B",
+    "link": "#8AB4FF",
+    "success": "#74C994",
+    "warning": "#E8C06E",
+    "error": "#F082A8",
+    "sidebarStrong": "#080A10",
+    "cardStrong": "#1B2030",
+    "borderStrong": "#9EB0E03D",
+    "cardBorderStrong": "#AEBBE84D"
+  },
+  "syntax": {
+    "comment": "#7984A6",
+    "punctuation": "#929BB8",
+    "property": "#86B8FA",
+    "deleted": "#F082A8",
+    "inserted": "#74C994",
+    "tag": "#EA8AAA",
+    "constant": "#E8C06E",
+    "number": "#E2B674",
+    "string": "#8FD1A4",
+    "attrName": "#C3A6FA",
+    "builtin": "#7CCCE0",
+    "operator": "#8EB4FA",
+    "variable": "#D8DEF0",
+    "attrValue": "#8FD1A4",
+    "keyword": "#BC9CF9",
+    "function": "#80ACFA",
+    "className": "#7CCCE0",
+    "regex": "#E8C06E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/cosmic-focus-home-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/chat-hajimi.svg",
+      "rendering": "auto",
+      "opacity": 0.82
+    }
+  }
+}

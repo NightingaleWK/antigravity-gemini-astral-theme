@@ -1,0 +1,57 @@
+{
+  "id": "gemini-astral-light",
+  "label": "Gemini 星辉",
+  "mode": "light",
+  "seeds": {
+    "background": "#F4F6FB",
+    "foreground": "#1E2436",
+    "primary": "#436AD0",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#6D4FD1",
+    "sidebar": "#ECEFF7",
+    "card": "#FFFFFF",
+    "homeGlow": "#5B82E81A",
+    "border": "#2C3E6B1A",
+    "cardBorder": "#2C3E6B24",
+    "link": "#3B63CC",
+    "success": "#237D52",
+    "warning": "#9F6B14",
+    "error": "#C23E6D",
+    "sidebarStrong": "#E3E8F4",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#2C3E6B33",
+    "cardBorderStrong": "#2C3E6B40"
+  },
+  "syntax": {
+    "comment": "#687490",
+    "punctuation": "#5B6682",
+    "property": "#3563B8",
+    "deleted": "#C23E6D",
+    "inserted": "#237D52",
+    "tag": "#BA3F6D",
+    "constant": "#9F6B14",
+    "number": "#A3661A",
+    "string": "#247A53",
+    "attrName": "#6D4FD1",
+    "builtin": "#1F7591",
+    "operator": "#4268C4",
+    "variable": "#28314A",
+    "attrValue": "#247A53",
+    "keyword": "#7150D6",
+    "function": "#3B64CC",
+    "className": "#1D7390",
+    "regex": "#9F6B14"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/chat-hajimi-light.svg",
+      "rendering": "auto",
+      "opacity": 0.82
+    }
+  }
+}
